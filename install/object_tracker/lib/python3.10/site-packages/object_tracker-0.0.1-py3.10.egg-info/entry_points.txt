@@ -1,0 +1,4 @@
+[console_scripts]
+image_processor = object_tracker.image_processor:main
+motion_controller = object_tracker.motion_controller:main
+

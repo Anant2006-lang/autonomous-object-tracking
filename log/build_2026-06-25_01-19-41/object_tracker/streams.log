@@ -1,0 +1,25 @@
+[0.398s] Invoking command in '/home/anant/tracking_ws/src/object_tracker': PYTHONPATH=/home/anant/tracking_ws/build/object_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anant/tracking_ws/install/object_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_tracker build --build-base /home/anant/tracking_ws/build/object_tracker/build install --record /home/anant/tracking_ws/build/object_tracker/install.log --single-version-externally-managed install_data
+[0.543s] running egg_info
+[0.544s] writing ../../build/object_tracker/object_tracker.egg-info/PKG-INFO
+[0.544s] writing dependency_links to ../../build/object_tracker/object_tracker.egg-info/dependency_links.txt
+[0.544s] writing entry points to ../../build/object_tracker/object_tracker.egg-info/entry_points.txt
+[0.544s] writing requirements to ../../build/object_tracker/object_tracker.egg-info/requires.txt
+[0.544s] writing top-level names to ../../build/object_tracker/object_tracker.egg-info/top_level.txt
+[0.545s] reading manifest file '../../build/object_tracker/object_tracker.egg-info/SOURCES.txt'
+[0.546s] writing manifest file '../../build/object_tracker/object_tracker.egg-info/SOURCES.txt'
+[0.546s] running build
+[0.546s] running build_py
+[0.546s] running install
+[0.546s] running install_lib
+[0.547s] running install_data
+[0.547s] copying launch/tracking.launch.py -> /home/anant/tracking_ws/install/object_tracker/share/object_tracker/launch
+[0.547s] copying worlds/tracking_world.sdf -> /home/anant/tracking_ws/install/object_tracker/share/object_tracker/worlds
+[0.547s] copying worlds/my_robot_world.sdf -> /home/anant/tracking_ws/install/object_tracker/share/object_tracker/worlds
+[0.547s] running install_egg_info
+[0.548s] removing '/home/anant/tracking_ws/install/object_tracker/lib/python3.10/site-packages/object_tracker-0.0.1-py3.10.egg-info' (and everything under it)
+[0.548s] Copying ../../build/object_tracker/object_tracker.egg-info to /home/anant/tracking_ws/install/object_tracker/lib/python3.10/site-packages/object_tracker-0.0.1-py3.10.egg-info
+[0.549s] running install_scripts
+[0.563s] Installing image_processor script to /home/anant/tracking_ws/install/object_tracker/lib/object_tracker
+[0.563s] Installing motion_controller script to /home/anant/tracking_ws/install/object_tracker/lib/object_tracker
+[0.563s] writing list of installed files to '/home/anant/tracking_ws/build/object_tracker/install.log'
+[0.580s] Invoked command in '/home/anant/tracking_ws/src/object_tracker' returned '0': PYTHONPATH=/home/anant/tracking_ws/build/object_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anant/tracking_ws/install/object_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_tracker build --build-base /home/anant/tracking_ws/build/object_tracker/build install --record /home/anant/tracking_ws/build/object_tracker/install.log --single-version-externally-managed install_data
