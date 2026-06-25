@@ -48,7 +48,7 @@ class MotionController(Node):
             twist.angular.z = -self.angular_kp * x_offset
 
             if area < self.stop_area:
-                twist.linear.x = self.linear_speed
+                twist.linear.x = -self.linear_speed
             else:
                 twist.linear.x = 0.0
                 self.get_logger().info('Close to ball — holding position')
